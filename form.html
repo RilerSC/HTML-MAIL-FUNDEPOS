@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+    <title>Formulario de Contacto - FUNDEPOS NextGen</title>
+    <style>
+        /* Variables de colores FUNDEPOS */
+        :root {
+            --fundepos-azul: #4A5E7F;
+            --fundepos-rojo: #930A20;
+            --fundepos-cian: #01EDF3;
+            --fundepos-magenta: #DA107B;
+            --fundepos-neutro: #f6f8fb;
+            --fundepos-blanco: #ffffff;
+            --fundepos-texto: #2c3e50;
+            --fundepos-texto-claro: #6c757d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--fundepos-neutro) 0%, var(--fundepos-blanco) 100%);
+            color: var(--fundepos-texto);
+            min-height: 100vh;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: var(--fundepos-blanco);
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(74, 94, 127, 0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .form-header {
+            background: linear-gradient(135deg, var(--fundepos-azul) 0%, var(--fundepos-rojo) 100%);
+            color: var(--fundepos-blanco);
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .form-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--fundepos-rojo) 0%, var(--fundepos-magenta) 50%, var(--fundepos-cian) 100%);
+        }
+
+        .form-header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .form-header p {
+            margin: 0.5rem 0 0 0;
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+
+        .form-body {
+            padding: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--fundepos-azul);
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input[type="text"], 
+        input[type="email"], 
+        input[type="tel"] {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e1e8ed;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: var(--fundepos-blanco);
+            color: var(--fundepos-texto);
+        }
+
+        input[type="text"]:focus, 
+        input[type="email"]:focus, 
+        input[type="tel"]:focus {
+            outline: none;
+            border-color: var(--fundepos-cian);
+            box-shadow: 0 0 0 3px rgba(1, 237, 243, 0.1);
+            transform: translateY(-1px);
+        }
+
+        input[type="text"]:valid, 
+        input[type="email"]:valid, 
+        input[type="tel"]:valid {
+            border-color: #28a745;
+        }
+
+        .submit-container {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 1rem;
+        }
+
+        input[type="submit"] {
+            background: linear-gradient(135deg, var(--fundepos-rojo) 0%, var(--fundepos-magenta) 100%);
+            color: var(--fundepos-blanco);
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(147, 10, 32, 0.3);
+        }
+
+        input[type="submit"]:hover {
+            background: linear-gradient(135deg, var(--fundepos-magenta) 0%, var(--fundepos-rojo) 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(147, 10, 32, 0.4);
+        }
+
+        input[type="submit"]:active {
+            transform: translateY(0);
+        }
+
+        .form-footer {
+            background: var(--fundepos-neutro);
+            padding: 1rem 2rem;
+            text-align: center;
+            border-top: 1px solid #e1e8ed;
+        }
+
+        .form-footer p {
+            margin: 0;
+            font-size: 0.8rem;
+            color: var(--fundepos-texto-claro);
+        }
+
+        /* Animación de entrada */
+        .form-container {
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            
+            .form-header {
+                padding: 1.5rem;
+            }
+            
+            .form-body {
+                padding: 1.5rem;
+            }
+            
+            .form-header h1 {
+                font-size: 1.3rem;
+            }
+            
+            input[type="submit"] {
+                width: 100%;
+                padding: 1.2rem;
+            }
+        }
+
+        /* Estados de validación visual */
+        .form-group.error input {
+            border-color: #dc3545;
+            box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+        }
+
+        .form-group.success input {
+            border-color: #28a745;
+            box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <h1>Programa NextGen</h1>
+            <p>Reserva tu cupo en el programa de liderazgo cooperativo</p>
+        </div>
+        
+        <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00D5e000000KyI5" method="POST">
+            <input type="hidden" name="oid" value="00D5e000000KyI5">
+            <input type="hidden" name="retURL" value="https://fundepos.ac.cr/">
+            <!-- Campo oculto para Programa de Interés -->
+            <input type="hidden" id="00NQK00000CkQ5p" name="00NQK00000CkQ5p" value="007">
+
+            <div class="form-body">
+                <div class="form-group">
+                    <label for="first_name">Nombre</label>
+                    <input id="first_name" maxlength="40" name="first_name" size="20" type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="last_name">Apellidos</label>
+                    <input id="last_name" maxlength="80" name="last_name" size="20" type="text" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" maxlength="80" name="email" size="20" type="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Teléfono</label>
+                    <input id="phone" maxlength="40" name="phone" size="20" type="tel" required>
+                </div>
+
+                <div class="submit-container">
+                    <input type="submit" name="submit" value="Enviar Solicitud">
+                </div>
+            </div>
+        </form>
+        
+       
+    </div>
+
+    <script>
+        // Validación visual mejorada
+        document.addEventListener('DOMContentLoaded', function() {
+            const formGroups = document.querySelectorAll('.form-group');
+            const inputs = document.querySelectorAll('input[required]');
+            
+            inputs.forEach(input => {
+                const formGroup = input.closest('.form-group');
+                
+                // Validación en tiempo real
+                input.addEventListener('input', function() {
+                    if (this.checkValidity()) {
+                        formGroup.classList.remove('error');
+                        formGroup.classList.add('success');
+                    } else {
+                        formGroup.classList.remove('success');
+                        formGroup.classList.add('error');
+                    }
+                });
+                
+                // Limpiar estados al enfocar
+                input.addEventListener('focus', function() {
+                    formGroup.classList.remove('error', 'success');
+                });
+                
+                // Validar al salir del campo
+                input.addEventListener('blur', function() {
+                    if (this.value !== '') {
+                        if (this.checkValidity()) {
+                            formGroup.classList.add('success');
+                        } else {
+                            formGroup.classList.add('error');
+                        }
+                    }
+                });
+            });
+            
+            // Mejorar validación de teléfono
+            const phoneInput = document.getElementById('phone');
+            phoneInput.addEventListener('input', function() {
+                // Permitir solo números, espacios, guiones y paréntesis
+                this.value = this.value.replace(/[^0-9\s\-\(\)\+]/g, '');
+            });
+            
+            // Confirmar envío
+            const form = document.querySelector('form');
+            form.addEventListener('submit', function(e) {
+                const submitBtn = document.querySelector('input[type="submit"]');
+                submitBtn.value = 'Enviando...';
+                submitBtn.disabled = true;
+                
+                // Re-habilitar si hay error de red
+                setTimeout(() => {
+                    if (submitBtn.disabled) {
+                        submitBtn.value = 'Enviar Solicitud';
+                        submitBtn.disabled = false;
+                    }
+                }, 10000);
+            });
+        });
+        
+        // Para establecer un valor diferente al predeterminado (007)
+        // document.getElementById('00NQK00000CkQ5p').value = 'valor_deseado';
+    </script>
+</body>
+</html>

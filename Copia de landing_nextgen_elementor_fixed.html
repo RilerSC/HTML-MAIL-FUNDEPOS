@@ -1,0 +1,1453 @@
+<style>
+/* NextGen Landing - Scoped CSS */
+#nextgen-landing {
+  /* Variables CSS */
+  --nx-azul: #4A5E7F;
+  --nx-rojo: #930A20;
+  --nx-cian: #01EDF3;
+  --nx-magenta: #DA107B;
+  --nx-neutro: #f6f8fb;
+  --nx-blanco: #ffffff;
+  --nx-texto: #2c3e50;
+  --nx-texto-claro: #6c757d;
+  --nx-sombra: 0 2px 10px rgba(0,0,0,0.1);
+  --nx-radio: 8px;
+  --nx-espacio: 1.5rem;
+  --nx-espacio-lg: 3rem;
+  
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--nx-texto);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#nextgen-landing *,
+#nextgen-landing *::before,
+#nextgen-landing *::after {
+  box-sizing: inherit;
+}
+
+/* Container general */
+#nextgen-landing .nx-container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Botones */
+#nextgen-landing .nx-btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: var(--nx-radio);
+  text-decoration: none;
+  font-weight: 600;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+#nextgen-landing .nx-btn:focus {
+  outline: 3px solid var(--nx-cian);
+  outline-offset: 2px;
+}
+
+#nextgen-landing .nx-btn--primary {
+  background: var(--nx-rojo);
+  color: white;
+  border-color: var(--nx-rojo);
+}
+
+#nextgen-landing .nx-btn--primary:hover {
+  background: #7a0919;
+  border-color: #7a0919;
+  color: white;
+}
+
+#nextgen-landing .nx-btn--secondary {
+  background: transparent;
+  color: var(--nx-azul);
+  border-color: var(--nx-azul);
+}
+
+#nextgen-landing .nx-btn--secondary:hover {
+  background: var(--nx-azul);
+  color: white;
+}
+
+/* Hero Section */
+#nextgen-landing .nx-hero {
+  background: linear-gradient(135deg, var(--nx-neutro) 0%, white 100%);
+  padding: var(--nx-espacio-lg) 0;
+  text-align: center;
+}
+
+#nextgen-landing .nx-hero-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: var(--nx-radio);
+  margin-bottom: 2rem;
+  box-shadow: var(--nx-sombra);
+}
+
+#nextgen-landing .nx-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: var(--nx-azul);
+  margin: 0 0 1rem 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+#nextgen-landing .nx-hero-bajada {
+  font-size: clamp(1.1rem, 3vw, 1.3rem);
+  color: var(--nx-texto-claro);
+  margin: 0 0 2rem 0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Secciones */
+#nextgen-landing .nx-section {
+  padding: var(--nx-espacio-lg) 0;
+}
+
+#nextgen-landing .nx-section--alt {
+  background: var(--nx-neutro);
+}
+
+#nextgen-landing .nx-section h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: var(--nx-azul);
+  margin: 0 0 2rem 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+#nextgen-landing .nx-section h3 {
+  font-size: 1.5rem;
+  color: var(--nx-azul);
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+}
+
+/* Tarjetas */
+#nextgen-landing .nx-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+#nextgen-landing .nx-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: var(--nx-radio);
+  box-shadow: var(--nx-sombra);
+  border-top: 4px solid var(--nx-cian);
+  transition: transform 0.3s ease;
+}
+
+#nextgen-landing .nx-card:hover {
+  transform: translateY(-2px);
+}
+
+#nextgen-landing .nx-card h4 {
+  color: var(--nx-azul);
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+#nextgen-landing .nx-card p {
+  margin: 0;
+  color: var(--nx-texto-claro);
+}
+
+/* Header de Beneficios */
+#nextgen-landing .nx-benefits-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+#nextgen-landing .nx-benefits-header h2 {
+  color: #4A5E7F;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+#nextgen-landing .nx-benefits-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #930A20 0%, #DA107B 50%, #01EDF3 100%);
+  border-radius: 2px;
+}
+
+#nextgen-landing .nx-benefits-subtitle {
+  color: #666;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Grid de Beneficios */
+#nextgen-landing .nx-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin: 3rem auto;
+  max-width: 800px;
+  justify-items: center;
+}
+
+/* Media queries específicas para Grid de Beneficios */
+@media (max-width: 900px) {
+  #nextgen-landing .nx-benefits-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+}
+
+@media (min-width: 901px) {
+  #nextgen-landing .nx-benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 800px;
+  }
+}
+
+/* Override específico para Elementor */
+.elementor-widget-html #nextgen-landing .nx-benefits-grid,
+.elementor-element #nextgen-landing .nx-benefits-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr) !important;
+  gap: 2rem !important;
+  margin: 3rem auto !important;
+  max-width: 800px !important;
+  justify-items: center !important;
+}
+
+@media (max-width: 900px) {
+  .elementor-widget-html #nextgen-landing .nx-benefits-grid,
+  .elementor-element #nextgen-landing .nx-benefits-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 400px !important;
+  }
+}
+
+#nextgen-landing .nx-benefit-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 4px 20px rgba(74, 94, 127, 0.08);
+  border: 1px solid rgba(74, 94, 127, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: auto;
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#nextgen-landing .nx-benefit-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #930A20 0%, #DA107B 50%, #01EDF3 100%);
+}
+
+#nextgen-landing .nx-benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(74, 94, 127, 0.15);
+}
+
+#nextgen-landing .nx-benefit-icon {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+#nextgen-landing .nx-benefit-content h4 {
+  color: #4A5E7F;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+#nextgen-landing .nx-benefit-content p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Iconos decorativos */
+#nextgen-landing .nx-icon-leadership,
+#nextgen-landing .nx-icon-governance,
+#nextgen-landing .nx-icon-ai,
+#nextgen-landing .nx-icon-methodology {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  position: relative;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #4A5E7F;
+}
+
+#nextgen-landing .nx-icon-leadership::after {
+  content: 'L';
+  font-size: 24px;
+  font-weight: bold;
+  color: #4A5E7F;
+}
+
+#nextgen-landing .nx-icon-governance::after {
+  content: 'G';
+  font-size: 24px;
+  font-weight: bold;
+  color: #930A20;
+}
+
+#nextgen-landing .nx-icon-ai::after {
+  content: 'IA';
+  font-size: 18px;
+  font-weight: bold;
+  color: #01EDF3;
+}
+
+#nextgen-landing .nx-icon-methodology::after {
+  content: 'M';
+  font-size: 24px;
+  font-weight: bold;
+  color: #DA107B;
+}
+
+/* Acordeones FAQ mejorados */
+#nextgen-landing .nx-accordion {
+  margin: 2rem 0;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#nextgen-landing .nx-accordion details {
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+#nextgen-landing .nx-accordion details:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+#nextgen-landing .nx-accordion details[open] {
+  border-left: 4px solid var(--nx-rojo);
+}
+
+#nextgen-landing .nx-accordion summary {
+  background: linear-gradient(135deg, var(--nx-rojo) 0%, #7a0818 100%);
+  color: white;
+  padding: 1.5rem 2rem;
+  cursor: pointer;
+  font-weight: 600;
+  position: relative;
+  transition: all 0.3s ease;
+  list-style: none;
+  font-size: 1.1rem;
+}
+
+#nextgen-landing .nx-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+#nextgen-landing .nx-accordion summary:hover {
+  background: linear-gradient(135deg, #7a0818 0%, var(--nx-rojo) 100%);
+}
+
+#nextgen-landing .nx-accordion summary:focus {
+  outline: 3px solid var(--nx-rojo);
+  outline-offset: -3px;
+}
+
+#nextgen-landing .nx-accordion summary:before {
+  content: "";
+  position: absolute;
+  right: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 12px;
+  height: 12px;
+  border-right: 3px solid var(--nx-cian);
+  border-bottom: 3px solid var(--nx-cian);
+  transform: translateY(-50%) rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+#nextgen-landing .nx-accordion details[open] summary:before {
+  transform: translateY(-50%) rotate(-135deg);
+}
+
+#nextgen-landing .nx-accordion .nx-accordion-content {
+  padding: 2rem;
+  background: white;
+  border-top: 1px solid rgba(147, 10, 32, 0.1);
+}
+
+#nextgen-landing .nx-accordion .nx-accordion-content p {
+  margin: 0;
+  line-height: 1.7;
+  color: var(--nx-texto);
+  font-size: 1rem;
+}
+
+/* Título FAQ mejorado */
+#nextgen-landing .nx-faq-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+#nextgen-landing .nx-faq-header h2 {
+  color: #4A5E7F;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+#nextgen-landing .nx-faq-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #930A20 0%, #DA107B 50%, #01EDF3 100%);
+  border-radius: 2px;
+}
+
+#nextgen-landing .nx-faq-subtitle {
+  color: #666;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Acordeones FAQ mejorados */
+
+#nextgen-landing .nx-faq-subtitle {
+  color: var(--nx-texto-claro);
+  font-size: 1.1rem;
+  margin-top: 1rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tarjetas de docentes minimalistas */
+#nextgen-landing .nx-faculty {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  justify-content: center;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#nextgen-landing .nx-faculty-card {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  border: 1px solid #f0f4f8;
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+  width: 280px;
+  flex-shrink: 0;
+}
+
+#nextgen-landing .nx-faculty-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border-color: var(--nx-cian);
+}
+
+#nextgen-landing .nx-faculty-card:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 3px;
+  background: var(--nx-rojo);
+  border-radius: 0 0 3px 3px;
+}
+
+#nextgen-landing .nx-faculty-avatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--nx-azul), var(--nx-cian));
+  border-radius: 50%;
+  margin: 0 auto 1.5rem auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  font-weight: 600;
+}
+
+#nextgen-landing .nx-faculty-card h4 {
+  color: var(--nx-rojo);
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+#nextgen-landing .nx-faculty-card .credentials {
+  color: var(--nx-azul);
+  font-weight: 500;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#nextgen-landing .nx-faculty-card .expertise {
+  color: var(--nx-texto-claro);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Sección de logística e inversión mejorada */
+#nextgen-landing .nx-logistics {
+  background: linear-gradient(135deg, var(--nx-azul) 0%, #3d4f6b 100%);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  margin: 2rem 0;
+}
+
+#nextgen-landing .nx-logistics:before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+  background-size: 50px 50px;
+  animation: float 20s infinite linear;
+}
+
+@keyframes float {
+  0% { transform: translateX(0) translateY(0); }
+  100% { transform: translateX(-100px) translateY(-100px); }
+}
+
+#nextgen-landing .nx-logistics h2 {
+  color: white;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-size: 2.2rem;
+  position: relative;
+  z-index: 2;
+}
+
+#nextgen-landing .nx-logistics-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+#nextgen-landing .nx-logistics-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#nextgen-landing .nx-logistics-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+#nextgen-landing .nx-logistics-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1rem auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+}
+
+#nextgen-landing .nx-logistics-icon.building {
+  background: linear-gradient(135deg, var(--nx-cian), var(--nx-azul));
+}
+
+#nextgen-landing .nx-logistics-icon.building:after {
+  content: "LUGAR";
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+}
+
+#nextgen-landing .nx-logistics-icon.calendar {
+  background: linear-gradient(135deg, var(--nx-magenta), var(--nx-rojo));
+}
+
+#nextgen-landing .nx-logistics-icon.calendar:after {
+  content: "OCT";
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+#nextgen-landing .nx-logistics-icon.investment {
+  background: linear-gradient(135deg, #ffd700, #ff8c00);
+}
+
+#nextgen-landing .nx-logistics-icon.investment:after {
+  content: "$";
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+#nextgen-landing .nx-logistics-card h4 {
+  color: var(--nx-cian);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#nextgen-landing .nx-logistics-card p {
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+#nextgen-landing .nx-logistics-card.investment p {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--nx-cian);
+}
+
+#nextgen-landing .nx-logistics-cta {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+#nextgen-landing .nx-logistics .nx-btn--primary {
+  background: var(--nx-rojo);
+  border-color: var(--nx-rojo);
+  padding: 1.2rem 2.5rem;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 15px rgba(147, 10, 32, 0.3);
+}
+
+#nextgen-landing .nx-logistics .nx-btn--primary:hover {
+  background: #7a0919;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(147, 10, 32, 0.4);
+}
+
+/* Formulario slot */
+#nextgen-landing .nx-form-slot {
+  background: white;
+  border: 2px dashed var(--nx-cian);
+  border-radius: var(--nx-radio);
+  padding: 3rem;
+  text-align: center;
+  margin: 2rem 0;
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#nextgen-landing .nx-form-slot:before {
+  content: "Aqu&iacute; se insertar&aacute; el formulario de Elementor";
+  color: var(--nx-texto-claro);
+  font-style: italic;
+}
+
+/* Header de Contacto */
+#nextgen-landing .nx-contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+#nextgen-landing .nx-contact-header h2 {
+  color: #4A5E7F;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+#nextgen-landing .nx-contact-header h2::after {
+  content: '';
+  position: absolute;
+  bottom: -0.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #930A20 0%, #DA107B 50%, #01EDF3 100%);
+  border-radius: 2px;
+}
+
+#nextgen-landing .nx-contact-subtitle {
+  color: #666;
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Cards de Contacto */
+#nextgen-landing .nx-contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin: 3rem 0;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#nextgen-landing .nx-contact-card {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(74, 94, 127, 0.08);
+  border: 1px solid rgba(74, 94, 127, 0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#nextgen-landing .nx-contact-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #930A20 0%, #DA107B 50%, #01EDF3 100%);
+}
+
+#nextgen-landing .nx-contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(74, 94, 127, 0.15);
+}
+
+#nextgen-landing .nx-contact-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #4A5E7F;
+}
+
+#nextgen-landing .nx-icon-phone::after {
+  content: 'TEL';
+  font-size: 16px;
+  font-weight: bold;
+  color: #25D366;
+}
+
+#nextgen-landing .nx-icon-email::after {
+  content: '@';
+  font-size: 32px;
+  font-weight: bold;
+  color: #930A20;
+}
+
+#nextgen-landing .nx-icon-web::after {
+  content: 'WEB';
+  font-size: 16px;
+  font-weight: bold;
+  color: #4A5E7F;
+}
+
+#nextgen-landing .nx-contact-content h4 {
+  color: #4A5E7F;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+#nextgen-landing .nx-contact-content p {
+  color: #666;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+#nextgen-landing .nx-contact-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#nextgen-landing .nx-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+#nextgen-landing .nx-btn-call {
+  background: #25D366;
+  color: white;
+  border-color: #25D366;
+}
+
+#nextgen-landing .nx-btn-call:hover {
+  background: #1eb954;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+#nextgen-landing .nx-btn-whatsapp {
+  background: #25D366;
+  color: white;
+  border-color: #25D366;
+}
+
+#nextgen-landing .nx-btn-whatsapp:hover {
+  background: #1eb954;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+#nextgen-landing .nx-btn-email {
+  background: #930A20;
+  color: white;
+  border-color: #930A20;
+}
+
+#nextgen-landing .nx-btn-email:hover {
+  background: #7a0818;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(147, 10, 32, 0.3);
+}
+
+#nextgen-landing .nx-btn-web {
+  background: #4A5E7F;
+  color: white;
+  border-color: #4A5E7F;
+}
+
+#nextgen-landing .nx-btn-web:hover {
+  background: #3d4f6b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(74, 94, 127, 0.3);
+}
+
+/* Iconos de botones */
+#nextgen-landing .nx-call-icon,
+#nextgen-landing .nx-whatsapp-icon,
+#nextgen-landing .nx-email-icon,
+#nextgen-landing .nx-web-icon {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+#nextgen-landing .nx-call-icon {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+#nextgen-landing .nx-call-icon::before {
+  content: "";
+}
+
+#nextgen-landing .nx-call-icon::after {
+  content: "";
+}
+
+#nextgen-landing .nx-whatsapp-icon {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+#nextgen-landing .nx-email-icon {
+  font-size: 1.2rem;
+}
+
+#nextgen-landing .nx-web-icon {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+/* Footer */
+#nextgen-landing .nx-footer {
+  background: var(--nx-azul);
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+#nextgen-landing .nx-footer p {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #nextgen-landing .nx-cards {
+    grid-template-columns: 1fr;
+  }
+  
+  #nextgen-landing .nx-faculty-card {
+    width: 100%;
+    max-width: 320px;
+  }
+  
+  #nextgen-landing .nx-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* FAQ responsive adjustments */
+  #nextgen-landing .nx-faq-header h2 {
+    font-size: 2rem;
+  }
+
+  #nextgen-landing .nx-faq-subtitle {
+    font-size: 1.1rem;
+  }
+
+  #nextgen-landing .nx-accordion {
+    max-width: 100%;
+    margin: 1rem 0;
+  }
+
+  #nextgen-landing .nx-accordion summary {
+    padding: 1.2rem 1.5rem;
+    font-size: 1rem;
+  }
+
+  #nextgen-landing .nx-accordion .nx-accordion-content {
+    padding: 1.5rem;
+  }
+
+  /* Benefits responsive adjustments */
+  #nextgen-landing .nx-benefits-header h2 {
+    font-size: 2rem;
+  }
+
+  #nextgen-landing .nx-benefits-subtitle {
+    font-size: 1.1rem;
+  }
+
+  #nextgen-landing .nx-benefits-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem;
+    max-width: 350px !important;
+  }
+
+  #nextgen-landing .nx-benefit-card {
+    padding: 1.5rem 1.25rem;
+    min-height: 250px;
+  }
+
+  #nextgen-landing .nx-benefit-content h4 {
+    font-size: 1.2rem;
+  }
+
+  /* Contact responsive adjustments */
+  #nextgen-landing .nx-contact-header h2 {
+    font-size: 2rem;
+  }
+
+  #nextgen-landing .nx-contact-subtitle {
+    font-size: 1.1rem;
+  }
+
+  #nextgen-landing .nx-contact-cards {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  #nextgen-landing .nx-contact-card {
+    padding: 1.5rem;
+  }
+
+  #nextgen-landing .nx-contact-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #nextgen-landing .nx-contact-btn {
+    width: 100%;
+    max-width: 200px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  #nextgen-landing {
+    --nx-espacio: 1rem;
+    --nx-espacio-lg: 2rem;
+  }
+  
+  #nextgen-landing .nx-table {
+    font-size: 0.9rem;
+  }
+  
+  #nextgen-landing .nx-table th,
+  #nextgen-landing .nx-table td {
+    padding: 0.5rem;
+  }
+}
+</style>
+
+<div id="nextgen-landing">
+  <!-- Hero Section -->
+  <section id="hero" class="nx-hero">
+    <div class="nx-container">
+      <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/Head_GLNX.png" 
+           alt="Liderazgo cooperativo NextGen" 
+           class="nx-hero-image" 
+           width="800" 
+           height="400">
+      <h1>&iexcl;Impulsa la Nueva Generaci&oacute;n de Liderazgo Cooperativo!</h1>
+      <p class="nx-hero-bajada">
+        Programa presencial intensivo para l&iacute;deres del sector cooperativo que integra estrategia, gobernanza, gesti&oacute;n integral de riesgos, sostenibilidad, comunicaci&oacute;n de alto impacto y liderazgo de la Inteligencia Artificial.
+      </p>
+    </div>
+  </section>
+
+  <!-- Por qué este programa -->
+  <section id="por-que" class="nx-section nx-section--alt">
+    <div class="nx-container">
+      <h2>&iquest;Por qu&eacute; este programa?</h2>
+      <p style="font-size: 1.2rem; text-align: center; max-width: 800px; margin: 0 auto;">
+        El programa combina perspectivas estrat&eacute;gicas, pensamiento cr&iacute;tico, gobierno corporativo, gesti&oacute;n integral de riesgos, comunicaci&oacute;n de alto impacto, liderazgo de la IA y sostenibilidad. Metodolog&iacute;a pr&aacute;ctica con casos, simulaciones, role-playing y debates para aplicar conceptos a situaciones reales.
+      </p>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section id="beneficios" class="nx-section">
+    <div class="nx-container">
+      <div class="nx-benefits-header">
+        <h2>Beneficios Clave</h2>
+        <p class="nx-benefits-subtitle">Desarrolla competencias estrat&eacute;gicas para liderar la transformaci&oacute;n del sector cooperativo</p>
+      </div>
+      
+      <div class="nx-benefits-grid">
+        <div class="nx-benefit-card">
+          <div class="nx-benefit-icon">
+            <div class="nx-icon-leadership"></div>
+          </div>
+          <div class="nx-benefit-content">
+            <h4>Liderazgo Transformador</h4>
+            <p>Visi&oacute;n estrat&eacute;gica y liderazgo transformador en el sector cooperativo.</p>
+          </div>
+        </div>
+
+        <div class="nx-benefit-card">
+          <div class="nx-benefit-icon">
+            <div class="nx-icon-governance"></div>
+          </div>
+          <div class="nx-benefit-content">
+            <h4>Gobernanza &amp; Riesgo</h4>
+            <p>Gobierno corporativo, gesti&oacute;n integral de riesgos y ciberseguridad (incluye riesgos tecnol&oacute;gicos, reputacionales y ASG).</p>
+          </div>
+        </div>
+
+        <div class="nx-benefit-card">
+          <div class="nx-benefit-icon">
+            <div class="nx-icon-ai"></div>
+          </div>
+          <div class="nx-benefit-content">
+            <h4>IA Aplicada</h4>
+            <p>Adopci&oacute;n de IA aplicada a la estrategia y al liderazgo.</p>
+          </div>
+        </div>
+
+        <div class="nx-benefit-card">
+          <div class="nx-benefit-icon">
+            <div class="nx-icon-methodology"></div>
+          </div>
+          <div class="nx-benefit-content">
+            <h4>Metodolog&iacute;a de Impacto</h4>
+            <p>Simulaciones, casos, role-playing y debates para aplicar conceptos a situaciones reales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contenido del programa (Temario) -->
+  <section id="temario" class="nx-section nx-section--alt">
+    <div class="nx-container">
+      <h2>Contenido del Programa</h2>
+      <div class="nx-accordion">
+        <details>
+          <summary>D&iacute;a 1: Fundamentos Estrat&eacute;gicos</summary>
+          <div class="nx-accordion-content">
+            <p><strong>Perspectivas estrat&eacute;gicas para el cooperativismo</strong></p>
+            <p><strong>Pensamiento cr&iacute;tico</strong> (simulador de alto nivel)</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>D&iacute;a 2: Gobernanza y Gesti&oacute;n de Riesgos</summary>
+          <div class="nx-accordion-content">
+            <p><strong>Gobernanza:</strong> modelo, herramientas, sucesi&oacute;n, cultura</p>
+            <p><strong>Administraci&oacute;n integral de riesgos:</strong> tecnol&oacute;gicos/ciber, estrat&eacute;gicos/reputacionales, ASG</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>D&iacute;a 3: Liderazgo Estrat&eacute;gico</summary>
+          <div class="nx-accordion-content">
+            <p><strong>Liderazgo estrat&eacute;gico:</strong> prospectiva y futuros aplicados a cooperativas</p>
+            <p><strong>Marca personal de l&iacute;der:</strong> identidad, imagen y principios clave</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>D&iacute;a 4: Comunicaci&oacute;n y Tecnolog&iacute;a</summary>
+          <div class="nx-accordion-content">
+            <p><strong>Comunicaci&oacute;n de alto impacto:</strong> mensajes persuasivos, audiencia, objetivos: cognici&oacute;n/afectos/conductas</p>
+            <p><strong>Liderazgo de la IA:</strong> preparaci&oacute;n organizacional y casos de negocio</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>D&iacute;a 5: Sostenibilidad y Transformaci&oacute;n</summary>
+          <div class="nx-accordion-content">
+            <p><strong>Sostenibilidad:</strong> responsabilidad ambiental, cambio clim&aacute;tico, sostenibilidad empresarial, econom&iacute;as alternativas</p>
+            <p><strong>Liderazgo transformacional:</strong> identidad y cultura para la transformaci&oacute;n</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Claustro docente -->
+  <section id="docentes" class="nx-section">
+    <div class="nx-container">
+      <h2>Claustro Docente</h2>
+                  <div class="nx-faculty">
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">JB</div>
+          <h4>Juan Carlos Barahona</h4>
+          <div class="credentials">MIT, INCAE</div>
+          <div class="expertise">Tecnolog&iacute;a, innovaci&oacute;n e IA</div>
+        </div>
+
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">LC</div>
+          <h4>Luis Cuenca</h4>
+          <div class="credentials">Ph.D. HEC Par&iacute;s, INCAE</div>
+          <div class="expertise">Gobernanza, control gerencial y &eacute;tica</div>
+        </div>
+
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">FL</div>
+          <h4>Francisco Loscos</h4>
+          <div class="credentials">MBA ESADE</div>
+          <div class="expertise">Liderazgo, talento y cambio organizacional</div>
+        </div>
+
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">OM</div>
+          <h4>Octavio Mart&iacute;nez</h4>
+          <div class="credentials">Ph.D. Univ. de Toronto, INCAE</div>
+          <div class="expertise">Estrategia competitiva y desarrollo sostenible</div>
+        </div>
+
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">RP</div>
+          <h4>Roc&iacute;o Pastor</h4>
+          <div class="credentials">MBA, U. Internacional de Catalu&ntilde;a</div>
+          <div class="expertise">Comunicaci&oacute;n de alto impacto, liderazgo y gesti&oacute;n del cambio</div>
+        </div>
+
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">KE</div>
+          <h4>Kenneth Esquivel</h4>
+          <div class="credentials">FUNDEPOS/UCR</div>
+          <div class="expertise">Gesti&oacute;n de riesgos, sostenibilidad</div>
+        </div>
+
+        <div class="nx-faculty-card">
+          <div class="nx-faculty-avatar">JC</div>
+          <h4>Jorge Campos</h4>
+          <div class="credentials">FUNDEPOS/UCR</div>
+          <div class="expertise">Sostenibilidad, gesti&oacute;n ambiental y desarrollo sostenible</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logística e inversión -->
+  <section id="inversion" class="nx-section nx-section--alt">
+    <div class="nx-container">
+      <div class="nx-logistics">
+        <h2>Log&iacute;stica e Inversi&oacute;n</h2>
+        
+        <div class="nx-logistics-content">
+          <div class="nx-logistics-card">
+            <div class="nx-logistics-icon building"></div>
+            <h4>Modalidad</h4>
+            <p>Presencial<br>Campamento Oikoumene, Cartago</p>
+          </div>
+          
+          <div class="nx-logistics-card">
+            <div class="nx-logistics-icon calendar"></div>
+            <h4>Fechas</h4>
+            <p>27 &ndash; 31 de octubre<br>5 d&iacute;as intensivos</p>
+          </div>
+          
+          <div class="nx-logistics-card investment">
+            <div class="nx-logistics-icon investment"></div>
+            <h4>Inversi&oacute;n</h4>
+            <p>$3.500</p>
+          </div>
+        </div>
+        
+        <div class="nx-logistics-cta">
+          <a href="#inscripcion" class="nx-btn nx-btn--primary">Asegurar mi cupo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="nx-section">
+    <div class="nx-container">
+      <div class="nx-faq-header">
+        <h2>Preguntas Frecuentes</h2>
+        <p class="nx-faq-subtitle">Resolvemos las dudas m&aacute;s comunes sobre el programa NextGen</p>
+      </div>
+      
+      <div class="nx-accordion">
+        <details>
+          <summary>&iquest;Necesito experiencia previa con IA?</summary>
+          <div class="nx-accordion-content">
+            <p>No es obligatoria. El programa tiene un enfoque pr&aacute;ctico y est&aacute; dise&ntilde;ado para profesionales con diferentes niveles de experiencia tecnol&oacute;gica.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>&iquest;Qu&eacute; dedicaci&oacute;n requiere?</summary>
+          <div class="nx-accordion-content">
+            <p>5 d&iacute;as presenciales con dedicaci&oacute;n completa recomendada para aprovechar al m&aacute;ximo la experiencia de aprendizaje intensivo.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>&iquest;Qui&eacute;nes deber&iacute;an asistir?</summary>
+          <div class="nx-accordion-content">
+            <p>Gerencias, direcciones, jefaturas, miembros de juntas y l&iacute;deres del sector cooperativo que busquen desarrollar competencias estrat&eacute;gicas y de liderazgo.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>&iquest;Incluye hospedaje y alimentaci&oacute;n?</summary>
+          <div class="nx-accordion-content">
+            <p>La inversi&oacute;n incluye todos los materiales del programa. Para detalles sobre hospedaje y alimentaci&oacute;n, consulte directamente con nuestro equipo.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>&iquest;Se otorga certificaci&oacute;n?</summary>
+          <div class="nx-accordion-content">
+            <p>S&iacute;, al completar satisfactoriamente el programa recibir&aacute; certificaci&oacute;n conjunta de FUNDEPOS, CENECOOP e INCAE Business School.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="nx-section">
+    <div class="nx-container">
+      <div class="nx-contact-header">
+        <h2>Contacto</h2>
+        <p class="nx-contact-subtitle">&iquest;Listo para transformar tu liderazgo? Cont&aacute;ctanos ahora</p>
+      </div>
+      
+      <div class="nx-contact-cards">
+        <div class="nx-contact-card">
+          <div class="nx-contact-icon">
+            <div class="nx-icon-phone"></div>
+          </div>
+          <div class="nx-contact-content">
+            <h4>Tel&eacute;fono</h4>
+            <p>+(506) 6043-6984</p>
+            <div class="nx-contact-actions">
+              <a href="tel:+50660436984" class="nx-contact-btn nx-btn-call" onclick="window.open('tel:+50660436984', '_self'); return true;">
+                <span class="nx-call-icon">Call</span>
+                Llamar
+              </a>
+              <a href="https://wa.me/50660436984?text=Hola%2C%20me%20interesa%20el%20programa%20NextGen%20de%20liderazgo%20cooperativo" target="_blank" class="nx-contact-btn nx-btn-whatsapp" onclick="window.open('https://wa.me/50660436984?text=Hola%2C%20me%20interesa%20el%20programa%20NextGen%20de%20liderazgo%20cooperativo', '_blank'); return true;">
+                <span class="nx-whatsapp-icon">WA</span>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="nx-contact-card">
+          <div class="nx-contact-icon">
+            <div class="nx-icon-email"></div>
+          </div>
+          <div class="nx-contact-content">
+            <h4>Email</h4>
+            <p>matricula@fundepos.ac.cr</p>
+            <div class="nx-contact-actions">
+              <a href="mailto:matricula@fundepos.ac.cr?subject=Consulta%20sobre%20programa%20NextGen&body=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20el%20programa%20NextGen%20de%20liderazgo%20cooperativo." class="nx-contact-btn nx-btn-email" onclick="window.open('mailto:matricula@fundepos.ac.cr?subject=Consulta%20sobre%20programa%20NextGen&body=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20el%20programa%20NextGen%20de%20liderazgo%20cooperativo.', '_self'); return true;">
+                <span class="nx-email-icon">@</span>
+                Escribir
+              </a>
+            </div>
+          </div>
+        </div>
+
+     
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="nx-footer">
+    <div class="nx-container">
+      <p>&copy; 2025 Universidad FUNDEPOS. Programa desarrollado en colaboraci&oacute;n con CENECOOP e INCAE Business School. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</div>
+
+<script>
+// Asegurar funcionalidad de botones de contacto
+document.addEventListener('DOMContentLoaded', function() {
+  // Botón de llamada
+  const callBtns = document.querySelectorAll('.nx-btn-call');
+  callBtns.forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const phone = '+50660436984';
+      // Intentar diferentes métodos
+      try {
+        window.location.href = 'tel:' + phone;
+      } catch(err) {
+        // Fallback: copiar número al clipboard
+        navigator.clipboard.writeText(phone).then(function() {
+          alert('Número copiado: ' + phone);
+        }).catch(function() {
+          alert('Número de teléfono: ' + phone);
+        });
+      }
+    });
+  });
+
+  // Botón de WhatsApp
+  const whatsappBtns = document.querySelectorAll('.nx-btn-whatsapp');
+  whatsappBtns.forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const url = 'https://wa.me/50660436984?text=Hola%2C%20me%20interesa%20el%20programa%20NextGen%20de%20liderazgo%20cooperativo';
+      window.open(url, '_blank');
+    });
+  });
+
+  // Botón de Email
+  const emailBtns = document.querySelectorAll('.nx-btn-email');
+  emailBtns.forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.preventDefault();
+      const email = 'matricula@fundepos.ac.cr';
+      const subject = 'Consulta sobre programa NextGen';
+      const body = 'Hola, me interesa conocer más sobre el programa NextGen de liderazgo cooperativo.';
+      
+      try {
+        window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      } catch(err) {
+        // Fallback: copiar email al clipboard
+        navigator.clipboard.writeText(email).then(function() {
+          alert('Email copiado: ' + email);
+        }).catch(function() {
+          alert('Email: ' + email);
+        });
+      }
+    });
+  });
+});
+</script>

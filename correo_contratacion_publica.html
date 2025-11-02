@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>FUNDEPOS - Módulo de Contratación Pública</title>
+    <!--[if mso]>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    <style type="text/css">
+        /* Reset styles para compatibilidad */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+            background-color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            width: 100% !important;
+            min-width: 100%;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        
+        table {
+            border-spacing: 0;
+            border-collapse: collapse;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        
+        img {
+            border: 0;
+            outline: none;
+            text-decoration: none;
+            -ms-interpolation-mode: bicubic;
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        
+        .header-container {
+            background-color: #ffffff;
+            padding: 20px 0;
+        }
+        
+        .content-container {
+            padding: 30px 40px;
+            text-align: left;
+        }
+        
+        .main-title {
+            color: #4A5E7F;
+            font-size: 24px;
+            font-weight: bold;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .subtitle {
+            color: #4A5E7F;
+            font-size: 18px;
+            font-weight: bold;
+            margin: 25px 0 15px 0;
+        }
+        
+        .body-text {
+            color: #333333;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        
+        .highlight-estrategia {
+            color: #DA107B;
+            font-weight: bold;
+        }
+        
+        .highlight-beneficio {
+            color: #930A20;
+            font-weight: bold;
+        }
+        
+        .beneficio-destacado {
+            background-color: #f8f9fa;
+            border: 2px solid #930A20;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .beneficio-titulo {
+            color: #930A20;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .beneficio-precio {
+            color: #4A5E7F;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        .precio-tachado {
+            color: #999999;
+            text-decoration: line-through;
+            font-size: 18px;
+            margin-right: 15px;
+        }
+        
+        .list-item {
+            color: #333333;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .list-bullet {
+            background-color: #01EDF3;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            position: absolute;
+            left: 8px;
+            top: 10px;
+        }
+        
+        .cta-container {
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        .footer-container {
+            background-color: #4A5E7F;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .footer-text {
+            color: #ffffff;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0;
+        }
+        
+        .footer-logo {
+            margin-bottom: 20px;
+        }
+        
+        .social-icons {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .social-icons a {
+            display: inline-block;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        
+        .social-icons img {
+            width: 30px;
+            height: 30px;
+            border: 0;
+            display: inline-block;
+            vertical-align: middle;
+            filter: brightness(0) invert(1);
+        }
+        
+        /* Estilos específicos para Outlook */
+        <!--[if mso]>
+        .email-container {
+            width: 600px;
+        }
+        .list-bullet {
+            background-color: #01EDF3;
+            width: 8px;
+            height: 8px;
+            mso-width-percent: 0;
+        }
+        <![endif]-->
+        
+        /* Media queries para dispositivos móviles */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            .content-container {
+                padding: 20px 15px !important;
+            }
+            
+            .main-title {
+                font-size: 20px !important;
+            }
+            
+            .subtitle {
+                font-size: 16px !important;
+            }
+            
+            .body-text {
+                font-size: 14px !important;
+            }
+            
+            .beneficio-destacado {
+                padding: 15px !important;
+                margin: 20px 0 !important;
+            }
+            
+            .beneficio-titulo {
+                font-size: 18px !important;
+            }
+            
+            .beneficio-precio {
+                font-size: 20px !important;
+            }
+            
+            .precio-tachado {
+                font-size: 16px !important;
+            }
+            
+            .social-icons a {
+                margin: 0 8px !important;
+            }
+            
+            .social-icons img {
+                width: 28px !important;
+                height: 28px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Contenedor principal para centrar el email -->
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #ffffff;">
+        <tr>
+            <td align="center" style="padding: 0;">
+                <!-- Contenedor del email con ancho máximo -->
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" class="email-container" style="max-width: 600px;">
+                    
+                    <!-- Header con logo -->
+                    <tr>
+                        <td class="header-container" align="center">
+                            <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/Logo_color.png" alt="FUNDEPOS Logo" style="max-width: 200px; height: auto; display: block;">
+                        </td>
+                    </tr>
+                    
+                    <!-- Imagen de encabezado -->
+                    <tr>
+                        <td align="center" style="padding: 0;">
+                            <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/img_head_contratacion.jpeg" alt="Módulo de Actualización en Normativa de Contratación Pública. Estrategia y Seguridad." style="width: 100%; max-width: 600px; height: auto; display: block;">
+                        </td>
+                    </tr>
+                    
+                    <!-- Contenido principal -->
+                    <tr>
+                        <td class="content-container">
+                            <!-- Título principal -->
+                            <h1 class="main-title">MÓDULO DE ACTUALIZACIÓN EN LA NORMATIVA DE CONTRATACIÓN PÚBLICA</h1>
+                            
+                            <!-- Mensaje central -->
+                            <p class="body-text">No basta con intentarlo, necesita <span class="highlight-estrategia">Estrategia y Seguridad</span>. Ponga al día su conocimiento con las reformas clave introducidas por la Ley General de Contratación Pública N° 9986 y su reglamento. Nuestro módulo esencial incorpora los criterios más recientes de la jurisprudencia administrativa y constitucional de Costa Rica, para asegurar que su gestión contractual sea transparente, eficiente y estratégica.</p>
+                            
+                            <!-- Lo que cubre el módulo -->
+                            <h2 class="subtitle">Lo que Cubre el Módulo:</h2>
+                            
+                            <div class="list-item">
+                                <div class="list-bullet"></div>
+                                <strong>Fundamentos y Gobernanza:</strong> Disposiciones generales, principios y régimen de prohibiciones.
+                            </div>
+                            
+                            <div class="list-item">
+                                <div class="list-bullet"></div>
+                                <strong>Contratación Estratégica:</strong> Enfoque en la profesionalización, uso estratégico del poder de compra, tecnología aplicada y Contratación Pública Electrónica.
+                            </div>
+                            
+                            <div class="list-item">
+                                <div class="list-bullet"></div>
+                                <strong>Procedimientos y Pliegos:</strong> Manejo de procedimientos ordinarios, extraordinarios y especiales, incluyendo casos prácticos para la elaboración de pliegos de condiciones.
+                            </div>
+                            
+                            <div class="list-item">
+                                <div class="list-bullet"></div>
+                                <strong>Ejecución y Régimen Sancionatorio:</strong> Tipología contractual, terminación del contrato, resolución de controversias y sanciones a particulares/funcionarios públicos.
+                            </div>
+                            
+                            <!-- Detalles del programa -->
+                            <h2 class="subtitle">Detalles del Programa</h2>
+                            
+                            <p class="body-text">
+                                <strong>Modalidad:</strong> Virtual<br>
+                                <strong>Duración:</strong> 32 Horas<br>
+                                <strong>Inversión Regular:</strong> $450.00
+                            </p>
+                            
+                            <!-- Beneficio destacado para egresados -->
+                            <div class="beneficio-destacado">
+                                <div class="beneficio-titulo">¡Beneficio Exclusivo para Egresados!</div>
+                                <p style="color: #333333; font-size: 16px; margin: 10px 0;">
+                                    Si eres egresado de nuestro programa de Contratación Pública, obtén un descuento especial:
+                                </p>
+                                <div class="beneficio-precio">
+                                    <span class="precio-tachado">$450.00</span>
+                                    <span style="color: #930A20;">$380.00</span>
+                                </div>
+                                <p style="color: #930A20; font-size: 14px; font-weight: bold; margin-top: 15px;">
+                                    ¡Ahorra $70.00 en tu actualización profesional!
+                                </p>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Botón CTA -->
+                    <tr>
+                        <td class="cta-container" align="center">
+                            <!--[if mso]>
+                            <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://fundepos.ac.cr/modulo-actualizacion-en-la-normativa-de-contratacion-publica/" style="height:50px;v-text-anchor:middle;width:280px;" arcsize="8%" stroke="f" fillcolor="#930A20">
+                                <w:anchorlock/>
+                                <center style="color:#ffffff;font-family:Arial,sans-serif;font-size:18px;font-weight:bold;">ACTUALIZARME AHORA</center>
+                            </v:roundrect>
+                            <![endif]-->
+                            <!--[if !mso]><!-->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 auto;">
+                                <tr>
+                                    <td align="center" style="background-color: #930A20; padding: 15px 40px; border-radius: 4px;">
+                                        <a href="https://fundepos.ac.cr/modulo-actualizacion-en-la-normativa-de-contratacion-publica/" target="_blank" style="color: #ffffff; text-decoration: none; font-size: 18px; font-weight: bold; display: block; font-family: Arial, sans-serif;">ACTUALIZARME AHORA</a>
+                                    </td>
+                                </tr>
+                            </table>
+                            <!--<![endif]-->
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td class="footer-container">
+                            <!-- Logo blanco -->
+                            <div class="footer-logo">
+                                <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/Logo_blanco-scaled.png" alt="FUNDEPOS Logo" style="max-width: 150px; height: auto; display: block; margin: 0 auto;">
+                            </div>
+                            
+                            <!-- Íconos de redes sociales -->
+                            <div class="social-icons">
+                                <a href="https://www.facebook.com/fundepos/" target="_blank" style="display: inline-block; margin: 0 10px; text-decoration: none;">
+                                    <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/faceboook.svg" alt="Facebook" style="width: 30px; height: 30px; border: 0; display: inline-block; vertical-align: middle; filter: brightness(0) invert(1);">
+                                </a>
+                                <a href="https://www.instagram.com/ufundepos/?hl=es" target="_blank" style="display: inline-block; margin: 0 10px; text-decoration: none;">
+                                    <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/instagram.svg" alt="Instagram" style="width: 30px; height: 30px; border: 0; display: inline-block; vertical-align: middle; filter: brightness(0) invert(1);">
+                                </a>
+                                <a href="https://www.linkedin.com/company/universidad-fundepos-de-costa-rica/" target="_blank" style="display: inline-block; margin: 0 10px; text-decoration: none;">
+                                    <img src="https://fundepos.ac.cr/wp-content/uploads/2025/10/linkedin.svg" alt="LinkedIn" style="width: 30px; height: 30px; border: 0; display: inline-block; vertical-align: middle; filter: brightness(0) invert(1);">
+                                </a>
+                            </div>
+                            
+                            <!-- Información de contacto -->
+                            <p class="footer-text">
+                                <strong>UNIVERSIDAD FUNDEPOS</strong><br>
+                                Teléfono: +(506) 4001-9254<br>
+                                Correo para Matrícula: matricula@fundepos.ac.cr<br>
+                                Web: www.fundepos.ac.cr
+                            </p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Enlace de desuscripción -->
+                    <tr>
+                        <td align="center" style="padding: 20px 10px; font-family: Arial, sans-serif; font-size: 12px; color: #666666; line-height: 16px;">
+                            <a href="*|UNSUB|*" style="color: #666666; text-decoration: underline;">Remove me from this audience</a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
